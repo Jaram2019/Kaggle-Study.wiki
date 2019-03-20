@@ -1,4 +1,4 @@
 
 ### 회의록
 
-[2019년 3월 20일](https://github.com/Jaram2019/Kaggle-Study/wiki/-)
+[2019년 3월 20일](https://github.com/Jaram2019/Kaggle-Study/wiki/19-03-20)
